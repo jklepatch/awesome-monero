@@ -94,6 +94,7 @@ A curated list of awesome resources for the Monero crypto-currency
 - With Bitcoin
     - [Shapeshift.io](https://shapeshift.io)
     - [Bisq.io](https://bisq.io)
+    - [BitcoinVN](https://bitcoinvn.io) - Non-custodial instant exchange supporting fiat-to-XMR and crypto-to-XMR swaps, operating since 2014
 
 - Guides
     - [How To Obtain Monero?](https://forum.getmonero.org/5/support/2384/the-easiest-way-to-buy-monero) - Tutorial from the official Monero forum
