@@ -99,6 +99,7 @@ A curated list of awesome resources for the Monero crypto-currency
     - [How To Obtain Monero?](https://forum.getmonero.org/5/support/2384/the-easiest-way-to-buy-monero) - Tutorial from the official Monero forum
     - [How To Buy Monero?](https://www.monero.how/how-to-buy-monero) - Tutorial from monero.how
     - [Buy Monero With Bitcoin](https://moneroeric.com/buy-monero-bitcoin-shapeshift-poloniex) - Tutorial from moneroeric.com
+- [HostDeFi](https://hostdefi.com) — free token-safety scanner grading tokens A+–F from on-chain checks (mint/freeze authority, liquidity, holder concentration) across Solana + 7 EVM chains. Keyless REST API, hosted MCP, x402 endpoints.
 
 ## Related Projects
 - Monero Projects
